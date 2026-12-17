@@ -1,0 +1,959 @@
+{
+  "schemaVersion": "1.1.0",
+  "exportedAt": "2026-11-28T07:01:59.655Z",
+  "application": {
+    "name": "MH Motor Necessities",
+    "tagline": "Car Air Conditioning Spare Parts Specialists",
+    "industry": "Automotive Spare Parts — Car Air Conditioning",
+    "primaryMarket": "India",
+    "routes": [
+      "/",
+      "/about",
+      "/products",
+      "/products/:slug",
+      "/track-order",
+      "/checkout",
+      "/enquiry",
+      "/contact",
+      "/docs",
+      "/admin"
+    ],
+    "logo": {
+      "path": "/assets/aistudio/Screenshot_2026-11-26_122330_d083c71a.png",
+      "mimeType": "image/png"
+    }
+  },
+  "websiteSettings": {
+    "id": 1,
+    "businessName": "MH Motor Necessities",
+    "tagline": "Car Air Conditioning Spare Parts Specialists",
+    "logoUrl": "/assets/aistudio/Screenshot_2026-11-26_122330_d083c71a.png",
+    "address": "[Verified Business Address Pending — Kashmere Gate Automotive Market Region, Delhi]",
+    "city": "New Delhi, India",
+    "phone": "+91-00000-00000",
+    "whatsappNumber": "910000000000",
+    "email": "enquiries@mhmotornecessities.example",
+    "operatingHours": "Mon–Sat: 10:00 AM – 7:00 PM IST (Sample Hours — Update in Admin)",
+    "mapLat": 28.6675,
+    "mapLng": 77.2282,
+    "isVerifiedDetails": false,
+    "updatedAt": "2026-11-28T06:32:08.867Z"
+  },
+  "paymentGateway": {
+    "gateway": "razorpay",
+    "razorpayEnabled": true,
+    "codSupported": true,
+    "mode": "sandbox_test",
+    "keyId": "rzp_sandbox_preview",
+    "displayName": "MH Motor Necessities",
+    "themeColor": "#0B1F3A",
+    "channels": {
+      "upi": true,
+      "card": true,
+      "wallet": true,
+      "netbanking": true
+    },
+    "currency": "INR",
+    "gstRatePercent": 18,
+    "freeShippingThresholdInr": 10000,
+    "standardShippingInr": 250
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Car AC Compressors",
+      "slug": "car-ac-compressors",
+      "description": "Rotary, scroll, and variable-displacement automotive air conditioning compressors engineered for passenger cars and commercial fleets.",
+      "imageUrl": "/src/assets/images/part_ac_compressor_1795845303354.jpg",
+      "displayOrder": 1,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 2
+    },
+    {
+      "id": 2,
+      "name": "AC Condensers",
+      "slug": "ac-condensers",
+      "description": "High-efficiency aluminum parallel-flow and multi-flow condensers built for high ambient heat dissipation across Indian driving conditions.",
+      "imageUrl": "/src/assets/images/part_ac_condenser_1795845304190.jpg",
+      "displayOrder": 2,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 3,
+      "name": "AC Evaporators",
+      "slug": "ac-evaporators",
+      "description": "Precision-brazed cabin evaporator assemblies designed for rapid thermal exchange and corrosion-resistant longevity.",
+      "imageUrl": "/src/assets/images/part_evaporator_coil_1795845304983.jpg",
+      "displayOrder": 3,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 4,
+      "name": "Cooling Coils",
+      "slug": "cooling-coils",
+      "description": "Replacement aluminum laminated and serpentine cooling coils for front and rear HVAC cabin units.",
+      "imageUrl": "/src/assets/images/part_evaporator_coil_1795845304983.jpg",
+      "displayOrder": 4,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 5,
+      "name": "Blower Motors",
+      "slug": "blower-motors",
+      "description": "Balanced 12V cabin blower motor assemblies and impeller wheels for quiet, high-CFM airflow delivery.",
+      "imageUrl": "/src/assets/images/part_blower_motor_1795845309502.jpg",
+      "displayOrder": 5,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 6,
+      "name": "Expansion Valves",
+      "slug": "expansion-valves",
+      "description": "Block-type and externally equalized thermal expansion valves (TXV) regulating R134a and R1234yf refrigerant flow.",
+      "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+      "displayOrder": 6,
+      "isFeatured": true,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 7,
+      "name": "Filters and Driers",
+      "slug": "filters-and-driers",
+      "description": "Receiver driers, desiccant bags, and cabin micro-filters that protect AC circuits from moisture and particulate contamination.",
+      "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+      "displayOrder": 7,
+      "isFeatured": false,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 8,
+      "name": "Magnetic Clutches",
+      "slug": "magnetic-clutches",
+      "description": "Electromagnetic clutch assemblies, pulleys, bearings, and field coils for dependable compressor engagement.",
+      "imageUrl": "/src/assets/images/part_ac_compressor_1795845303354.jpg",
+      "displayOrder": 8,
+      "isFeatured": false,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 9,
+      "name": "AC Pipes and Hoses",
+      "slug": "ac-pipes-and-hoses",
+      "description": "High-pressure discharge lines, suction hoses, barrier hose assemblies, and aluminum crimp fittings.",
+      "imageUrl": "/src/assets/images/hero_automotive_ac_1795845302451.jpg",
+      "displayOrder": 9,
+      "isFeatured": false,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 10,
+      "name": "Pressure Sensors",
+      "slug": "pressure-sensors",
+      "description": "Binary, trinary, and linear AC refrigerant pressure switches and transducers for ECU-controlled HVAC protection.",
+      "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+      "displayOrder": 10,
+      "isFeatured": false,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    },
+    {
+      "id": 11,
+      "name": "Other Automotive AC Components",
+      "slug": "other-automotive-ac-components",
+      "description": "Condenser fan assemblies, O-ring seal kits, thermistor sensors, control valves, and workshop service fittings.",
+      "imageUrl": "/src/assets/images/hero_automotive_ac_1795845302451.jpg",
+      "displayOrder": 11,
+      "isFeatured": false,
+      "createdAt": "2026-11-28T06:09:42.120Z",
+      "productCount": 1
+    }
+  ],
+  "catalogFacets": {
+    "brands": [
+      "Sample Aftermarket Pro",
+      "Sample OEM-Grade Series",
+      "Sample Precision HVAC",
+      "Sample Thermal Line",
+      "Sample Workshop Essentials"
+    ],
+    "makes": [
+      "Honda (Sample)",
+      "Hyundai (Sample)",
+      "Kia (Sample)",
+      "Mahindra (Sample)",
+      "Maruti Suzuki (Sample)",
+      "Skoda (Sample)",
+      "Tata (Sample)",
+      "Toyota (Sample)",
+      "Universal Workshop (Sample)",
+      "Volkswagen (Sample)"
+    ],
+    "models": [
+      "Amaze",
+      "Baleno",
+      "Bolero / Scorpio",
+      "Ciaz / S-Cross",
+      "City",
+      "Creta",
+      "Ertiga / Brezza",
+      "Fortuner",
+      "Innova Crysta",
+      "Multi-Brand Passenger Vehicles",
+      "Nexon",
+      "Polo / Vento",
+      "Rapid / Octavia",
+      "Scorpio-N / XUV300",
+      "Seltos",
+      "Swift / Dzire",
+      "Tiago / Altroz",
+      "Verna / Venue",
+      "WagonR / Celerio",
+      "i20 / Grand i10"
+    ],
+    "priceRange": {
+      "min": 850,
+      "max": 11900
+    }
+  },
+  "products": [
+    {
+      "id": 7,
+      "categoryId": 6,
+      "name": "Sample Block-Type Thermal Expansion Valve (TXV)",
+      "slug": "sample-block-thermal-expansion-valve",
+      "sku": "SAMPLE-TXV-701",
+      "brand": "Sample Precision HVAC",
+      "shortDescription": "Sample machined aluminum block expansion valve for accurate superheat refrigerant metering.",
+      "description": "Sample listing for a block-style automotive thermal expansion valve suitable for R134a HVAC loops. Replace with verified tonnage, port sizing, and OEM part numbers in the Admin Dashboard.",
+      "specifications": {
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Refrigerant": "R134a (Sample)",
+        "Valve Style": "2-Bolt Aluminum Block TXV (Sample)",
+        "Body Material": "Machined Billet Aluminum (Sample)",
+        "Nominal Capacity": "1.5 – 2.0 Ton (Sample)"
+      },
+      "unitPriceInr": 1450,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:44.214Z",
+      "updatedAt": "2026-11-28T06:09:44.214Z",
+      "categoryName": "Expansion Valves",
+      "categorySlug": "expansion-valves",
+      "images": [
+        {
+          "id": 7,
+          "productId": 7,
+          "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+          "altText": "Sample machined aluminum car AC block expansion valve",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 13,
+          "productId": 7,
+          "make": "Maruti Suzuki (Sample)",
+          "model": "WagonR / Celerio",
+          "yearRange": "2016–2024",
+          "engineOrVariant": "1.0L / 1.2L (Sample)",
+          "notes": "Verify port O-ring diameters"
+        },
+        {
+          "id": 14,
+          "productId": 7,
+          "make": "Volkswagen (Sample)",
+          "model": "Polo / Vento",
+          "yearRange": "2014–2022",
+          "engineOrVariant": "MPI / TSI / TDI (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "categoryId": 5,
+      "name": "Sample 12V Cabin AC Blower Motor with Impeller Wheel",
+      "slug": "sample-12v-cabin-blower-motor",
+      "sku": "SAMPLE-BLW-601",
+      "brand": "Sample OEM-Grade Series",
+      "shortDescription": "Sample dynamically balanced cabin blower fan and sealed DC motor assembly.",
+      "description": "Sample cabin blower motor assembly with composite squirrel-cage fan wheel and 2-pin OE-style harness connector. Clearly labelled as sample catalogue data pending verified stock upload.",
+      "specifications": {
+        "Voltage": "12V DC (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Connector Type": "2-Pin Sealed Socket (Sample)",
+        "Wheel Material": "Balanced ABS Composite (Sample)",
+        "Rotation Direction": "Clockwise / Counter-Clockwise Variants (Sample)"
+      },
+      "unitPriceInr": 2850,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:43.905Z",
+      "updatedAt": "2026-11-28T06:09:43.905Z",
+      "categoryName": "Blower Motors",
+      "categorySlug": "blower-motors",
+      "images": [
+        {
+          "id": 6,
+          "productId": 6,
+          "imageUrl": "/src/assets/images/part_blower_motor_1795845309502.jpg",
+          "altText": "Sample car cabin AC blower motor with black squirrel-cage impeller wheel",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 11,
+          "productId": 6,
+          "make": "Hyundai (Sample)",
+          "model": "i20 / Grand i10",
+          "yearRange": "2015–2023",
+          "engineOrVariant": "All Variants (Sample)",
+          "notes": "Verify connector pin orientation"
+        },
+        {
+          "id": 12,
+          "productId": 6,
+          "make": "Maruti Suzuki (Sample)",
+          "model": "Ertiga / Brezza",
+          "yearRange": "2018–2024",
+          "engineOrVariant": "1.5L K15B/K15C (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "categoryId": 3,
+      "name": "Sample Laminated Plate-Fin AC Evaporator Unit",
+      "slug": "sample-laminated-ac-evaporator",
+      "sku": "SAMPLE-EVP-401",
+      "brand": "Sample Thermal Line",
+      "shortDescription": "Sample compact cabin evaporator core engineered for rapid cabin pull-down cooling.",
+      "description": "Sample automotive AC evaporator listing showcasing dual aluminum inlet/outlet pipes and high-density louvered fins. Update with verified OEM part codes and dimensions from the Admin Console.",
+      "specifications": {
+        "Core Type": "Laminated Plate-Fin Aluminum (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Surface Finish": "Hydrophilic Anti-Corrosion Coat (Sample)",
+        "Connection Type": "Block Valve O-Ring Interface (Sample)"
+      },
+      "unitPriceInr": 3600,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:43.286Z",
+      "updatedAt": "2026-11-28T06:09:43.286Z",
+      "categoryName": "AC Evaporators",
+      "categorySlug": "ac-evaporators",
+      "images": [
+        {
+          "id": 4,
+          "productId": 4,
+          "imageUrl": "/src/assets/images/part_evaporator_coil_1795845304983.jpg",
+          "altText": "Sample laminated aluminum car AC evaporator core",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 8,
+          "productId": 4,
+          "make": "Honda (Sample)",
+          "model": "Amaze",
+          "yearRange": "2018–2024",
+          "engineOrVariant": "1.2L Petrol (Sample)",
+          "notes": "Sample fitment reference only"
+        },
+        {
+          "id": 7,
+          "productId": 4,
+          "make": "Honda (Sample)",
+          "model": "City",
+          "yearRange": "2014–2023",
+          "engineOrVariant": "1.5L i-VTEC / i-DTEC (Sample)",
+          "notes": "Confirm pipe angle before dispatch"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "categoryId": 2,
+      "name": "Sample Parallel-Flow Aluminum AC Condenser with Sub-Cooler",
+      "slug": "sample-parallel-flow-ac-condenser",
+      "sku": "SAMPLE-CND-301",
+      "brand": "Sample OEM-Grade Series",
+      "shortDescription": "Sample micro-channel brazed aluminum condenser featuring integrated receiver drier bottle.",
+      "description": "Sample product record illustrating an automotive parallel-flow AC condenser core with side-mounted receiver drier canister and block fittings. Designed for demonstration until verified catalogue records are entered.",
+      "specifications": {
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Core Thickness": "16 mm (Sample)",
+        "Integrated Drier": "Yes — Side-Mounted Canister (Sample)",
+        "Core Construction": "Brazed Parallel-Flow Aluminum (Sample)",
+        "Pressure Test Rating": "Nitrogen Leak Tested (Sample)"
+      },
+      "unitPriceInr": 4250,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:42.974Z",
+      "updatedAt": "2026-11-28T06:09:42.974Z",
+      "categoryName": "AC Condensers",
+      "categorySlug": "ac-condensers",
+      "images": [
+        {
+          "id": 3,
+          "productId": 3,
+          "imageUrl": "/src/assets/images/part_ac_condenser_1795845304190.jpg",
+          "altText": "Sample aluminum parallel-flow car AC condenser with integrated receiver bottle",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 6,
+          "productId": 3,
+          "make": "Toyota (Sample)",
+          "model": "Fortuner",
+          "yearRange": "2017–2023",
+          "engineOrVariant": "2.8L Diesel (Sample)",
+          "notes": "Sample fitment reference only"
+        },
+        {
+          "id": 5,
+          "productId": 3,
+          "make": "Toyota (Sample)",
+          "model": "Innova Crysta",
+          "yearRange": "2016–2023",
+          "engineOrVariant": "2.4L Diesel / 2.7L Petrol (Sample)",
+          "notes": "Verify block fitting orientation"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "categoryId": 1,
+      "name": "Sample Variable Displacement Swash-Plate Compressor",
+      "slug": "sample-variable-displacement-compressor",
+      "sku": "SAMPLE-CMP-204",
+      "brand": "Sample Thermal Line",
+      "shortDescription": "Sample high-capacity compressor unit with electronic control valve for mid-size SUVs and sedans.",
+      "description": "Representative sample listing for a variable-displacement swash-plate AC compressor designed for heavy-duty Indian summer cooling loads. Replace with verified brand, part number, and OEM cross-references in the Admin Dashboard.",
+      "specifications": {
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Pulley Grooves": "6-PK Clutchless / ECV (Sample)",
+        "Housing Material": "Die-Cast Aluminum Alloy (Sample)",
+        "Refrigerant Type": "R134a (Sample)",
+        "Operating Voltage": "12V DC (Sample)"
+      },
+      "unitPriceInr": 11900,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:42.664Z",
+      "updatedAt": "2026-11-28T06:09:42.664Z",
+      "categoryName": "Car AC Compressors",
+      "categorySlug": "car-ac-compressors",
+      "images": [
+        {
+          "id": 2,
+          "productId": 2,
+          "imageUrl": "/src/assets/images/part_ac_compressor_1795845303354.jpg",
+          "altText": "Sample variable displacement automotive AC compressor assembly",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 3,
+          "productId": 2,
+          "make": "Hyundai (Sample)",
+          "model": "Creta",
+          "yearRange": "2016–2023",
+          "engineOrVariant": "1.5L / 1.6L (Sample)",
+          "notes": "Confirm pulley diameter via WhatsApp"
+        },
+        {
+          "id": 4,
+          "productId": 2,
+          "make": "Kia (Sample)",
+          "model": "Seltos",
+          "yearRange": "2019–2024",
+          "engineOrVariant": "1.5L Petrol/Diesel (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "categoryId": 1,
+      "name": "Sample 5-Groove Rotary Car AC Compressor Assembly",
+      "slug": "sample-5-groove-rotary-ac-compressor",
+      "sku": "SAMPLE-CMP-101",
+      "brand": "Sample OEM-Grade Series",
+      "shortDescription": "Clearly labelled sample compressor listing demonstrating technical specs and multi-vehicle fitment layout.",
+      "description": "Sample catalogue entry for a 12V rotary automotive AC compressor with integrated 5-PK electromagnetic clutch pulley. All specifications, SKU references, and vehicle compatibility entries are clearly marked sample data until verified inventory is uploaded via the Admin Dashboard.",
+      "specifications": {
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Mounting Type": "Direct Bolt-On Ear Mount (Sample)",
+        "Lubricant Type": "PAG 46 Pre-Filled Spec (Sample)",
+        "Pulley Grooves": "5-PK Multi-Ribbed (Sample)",
+        "Refrigerant Type": "R134a Compatible (Sample)",
+        "Operating Voltage": "12V DC (Sample)"
+      },
+      "unitPriceInr": 8450,
+      "availability": "in_stock",
+      "isPopular": true,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:42.336Z",
+      "updatedAt": "2026-11-28T06:09:42.336Z",
+      "categoryName": "Car AC Compressors",
+      "categorySlug": "car-ac-compressors",
+      "images": [
+        {
+          "id": 1,
+          "productId": 1,
+          "imageUrl": "/src/assets/images/part_ac_compressor_1795845303354.jpg",
+          "altText": "Sample aluminum car AC compressor with multi-ribbed clutch pulley",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 2,
+          "productId": 1,
+          "make": "Maruti Suzuki (Sample)",
+          "model": "Baleno",
+          "yearRange": "2017–2023",
+          "engineOrVariant": "1.2L K-Series (Sample)",
+          "notes": "Sample fitment reference only"
+        },
+        {
+          "id": 1,
+          "productId": 1,
+          "make": "Maruti Suzuki (Sample)",
+          "model": "Swift / Dzire",
+          "yearRange": "2018–2024",
+          "engineOrVariant": "1.2L Petrol (Sample)",
+          "notes": "Verify bracket & clutch connector before ordering"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "categoryId": 11,
+      "name": "Sample HNBR Automotive AC O-Ring & Service Valve Core Kit",
+      "slug": "sample-hnbr-oring-service-kit",
+      "sku": "SAMPLE-OTH-1201",
+      "brand": "Sample Workshop Essentials",
+      "shortDescription": "Sample workshop service kit containing R134a-resistant HNBR O-rings and Schrader service valve cores.",
+      "description": "Sample workshop consumables and accessory kit under Other Automotive AC Components. Replace with actual verified accessory bundles via the Admin Console.",
+      "specifications": {
+        "Packaging": "Assorted Compartmentalized Box (Sample)",
+        "Application": "Workshops, AC Mechanics & Distributors (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Elastomer Grade": "Green HNBR (R134a / PAG Safe) (Sample)"
+      },
+      "unitPriceInr": 850,
+      "availability": "in_stock",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:45.771Z",
+      "updatedAt": "2026-11-28T06:09:45.771Z",
+      "categoryName": "Other Automotive AC Components",
+      "categorySlug": "other-automotive-ac-components",
+      "images": [
+        {
+          "id": 12,
+          "productId": 12,
+          "imageUrl": "/src/assets/images/hero_automotive_ac_1795845302451.jpg",
+          "altText": "Sample automotive AC workshop components and service fittings",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 20,
+          "productId": 12,
+          "make": "Universal Workshop (Sample)",
+          "model": "Multi-Brand Passenger Vehicles",
+          "yearRange": "2010–2025",
+          "engineOrVariant": "R134a AC Systems (Sample)",
+          "notes": "Confirm fitting sizes per vehicle"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "categoryId": 10,
+      "name": "Sample 3-Pin Linear AC Refrigerant Pressure Sensor Switch",
+      "slug": "sample-ac-pressure-sensor-switch",
+      "sku": "SAMPLE-PRS-1101",
+      "brand": "Sample Precision HVAC",
+      "shortDescription": "Sample brass-threaded 3-pin AC pressure transducer for ECU fan staging and compressor safety cut-off.",
+      "description": "Sample high/low pressure sensor switch listing for modern electronically controlled automotive HVAC circuits. Update with verified pinout and thread pitch in Admin.",
+      "specifications": {
+        "Function": "High/Low Cut-Out & Cooling Fan Staging (Sample)",
+        "Connector": "3-Pin Waterproof Automotive Socket (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Body Material": "Machined Brass & Glass-Filled Nylon (Sample)"
+      },
+      "unitPriceInr": 1150,
+      "availability": "in_stock",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:45.458Z",
+      "updatedAt": "2026-11-28T06:09:45.458Z",
+      "categoryName": "Pressure Sensors",
+      "categorySlug": "pressure-sensors",
+      "images": [
+        {
+          "id": 11,
+          "productId": 11,
+          "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+          "altText": "Sample brass automotive AC refrigerant pressure sensor switch",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 18,
+          "productId": 11,
+          "make": "Hyundai (Sample)",
+          "model": "Verna / Venue",
+          "yearRange": "2018–2024",
+          "engineOrVariant": "Petrol & Diesel (Sample)",
+          "notes": "Verify connector keyway prior to dispatch"
+        },
+        {
+          "id": 19,
+          "productId": 11,
+          "make": "Maruti Suzuki (Sample)",
+          "model": "Ciaz / S-Cross",
+          "yearRange": "2016–2023",
+          "engineOrVariant": "1.5L Smart Hybrid (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "categoryId": 9,
+      "name": "Sample High-Pressure Discharge & Suction AC Hose Assembly",
+      "slug": "sample-ac-discharge-suction-hose",
+      "sku": "SAMPLE-HPS-1001",
+      "brand": "Sample Aftermarket Pro",
+      "shortDescription": "Sample multi-layer reduced-barrier refrigerant hose with crimped aluminum fittings and service port.",
+      "description": "Sample AC pipe and hose assembly listing demonstrating barrier-hose construction for low refrigerant permeation and high burst pressure tolerance.",
+      "specifications": {
+        "Fittings": "Crimped Aluminum Alloy w/ Charge Port (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Hose Standard": "SAE J2064 Barrier Hose Spec (Sample)",
+        "Operating Temp": "-30°C to +125°C (Sample)"
+      },
+      "unitPriceInr": 2200,
+      "availability": "on_order",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:45.148Z",
+      "updatedAt": "2026-11-28T06:09:45.148Z",
+      "categoryName": "AC Pipes and Hoses",
+      "categorySlug": "ac-pipes-and-hoses",
+      "images": [
+        {
+          "id": 10,
+          "productId": 10,
+          "imageUrl": "/src/assets/images/hero_automotive_ac_1795845302451.jpg",
+          "altText": "Sample automotive AC refrigerant pipes and braided barrier hoses",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 17,
+          "productId": 10,
+          "make": "Tata (Sample)",
+          "model": "Tiago / Altroz",
+          "yearRange": "2017–2024",
+          "engineOrVariant": "1.2L Revotron (Sample)",
+          "notes": "Confirm routing bends with sample photo"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "categoryId": 8,
+      "name": "Sample Electromagnetic Compressor Clutch & Field Coil Kit",
+      "slug": "sample-magnetic-clutch-kit",
+      "sku": "SAMPLE-MCL-901",
+      "brand": "Sample OEM-Grade Series",
+      "shortDescription": "Sample 3-piece compressor clutch hub, pulley bearing, and 12V copper-wound field coil assembly.",
+      "description": "Sample magnetic clutch repair kit designed to restore compressor engagement without replacing the complete compressor housing. Replace with verified pulley diameter and bearing specifications via Admin.",
+      "specifications": {
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Coil Voltage": "12V DC (Sample)",
+        "Kit Contents": "Hub Plate, Pulley w/ Bearing, Field Coil (Sample)",
+        "Pulley Profile": "6-PK / 115 mm Outer Diameter (Sample)"
+      },
+      "unitPriceInr": 3400,
+      "availability": "on_order",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:44.839Z",
+      "updatedAt": "2026-11-28T06:09:44.839Z",
+      "categoryName": "Magnetic Clutches",
+      "categorySlug": "magnetic-clutches",
+      "images": [
+        {
+          "id": 9,
+          "productId": 9,
+          "imageUrl": "/src/assets/images/part_ac_compressor_1795845303354.jpg",
+          "altText": "Sample car AC compressor electromagnetic clutch assembly",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 16,
+          "productId": 9,
+          "make": "Skoda (Sample)",
+          "model": "Rapid / Octavia",
+          "yearRange": "2015–2022",
+          "engineOrVariant": "TDI / TSI (Sample)",
+          "notes": "Check compressor body code before ordering"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "categoryId": 7,
+      "name": "Sample Stainless Receiver Drier & Desiccant Cartridge",
+      "slug": "sample-receiver-drier-cartridge",
+      "sku": "SAMPLE-FDR-801",
+      "brand": "Sample Precision HVAC",
+      "shortDescription": "Sample inline moisture-absorbing receiver drier engineered to protect compressors after service.",
+      "description": "Sample receiver drier listing featuring molecular sieve desiccant core and brazed steel/aluminum ports. Clearly marked as placeholder inventory until verified data is uploaded.",
+      "specifications": {
+        "Filtration": "Integrated Fine Mesh Strainer (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Desiccant Media": "XH-7 / XH-9 Molecular Sieve (Sample)",
+        "Port Connection": "Male O-Ring / Pad Mount (Sample)"
+      },
+      "unitPriceInr": 980,
+      "availability": "in_stock",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:44.524Z",
+      "updatedAt": "2026-11-28T06:09:44.524Z",
+      "categoryName": "Filters and Driers",
+      "categorySlug": "filters-and-driers",
+      "images": [
+        {
+          "id": 8,
+          "productId": 8,
+          "imageUrl": "/src/assets/images/part_valves_clutches_1795845305767.jpg",
+          "altText": "Sample automotive AC receiver drier cylinder and filter component",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 15,
+          "productId": 8,
+          "make": "Mahindra (Sample)",
+          "model": "Bolero / Scorpio",
+          "yearRange": "2015–2024",
+          "engineOrVariant": "mHawk / m2DiCR (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "categoryId": 4,
+      "name": "Sample Serpentine Cabin AC Cooling Coil",
+      "slug": "sample-serpentine-cooling-coil",
+      "sku": "SAMPLE-CLC-501",
+      "brand": "Sample Aftermarket Pro",
+      "shortDescription": "Sample heavy-duty front cabin cooling coil built for compact SUVs and commercial passenger vehicles.",
+      "description": "Sample cooling coil entry demonstrating technical attribute structure and vehicle model searchability. Replace with verified dimensions and pricing/availability notes in the Admin Dashboard.",
+      "specifications": {
+        "Material": "3003 Grade Aluminum Alloy (Sample)",
+        "Core Depth": "38 mm (Sample)",
+        "Data Notice": "Sample Listing (Pending Verified Inventory)",
+        "Fitting Style": "Flare / O-Ring Union (Sample)"
+      },
+      "unitPriceInr": 3250,
+      "availability": "in_stock",
+      "isPopular": false,
+      "isSampleData": true,
+      "createdAt": "2026-11-28T06:09:43.595Z",
+      "updatedAt": "2026-11-28T06:09:43.595Z",
+      "categoryName": "Cooling Coils",
+      "categorySlug": "cooling-coils",
+      "images": [
+        {
+          "id": 5,
+          "productId": 5,
+          "imageUrl": "/src/assets/images/part_evaporator_coil_1795845304983.jpg",
+          "altText": "Sample aluminum car AC cooling coil assembly",
+          "isPrimary": true,
+          "sortOrder": 0
+        }
+      ],
+      "compatibilities": [
+        {
+          "id": 10,
+          "productId": 5,
+          "make": "Mahindra (Sample)",
+          "model": "Scorpio-N / XUV300",
+          "yearRange": "2019–2024",
+          "engineOrVariant": "Diesel & Petrol (Sample)",
+          "notes": "Confirm HVAC housing revision"
+        },
+        {
+          "id": 9,
+          "productId": 5,
+          "make": "Tata (Sample)",
+          "model": "Nexon",
+          "yearRange": "2018–2024",
+          "engineOrVariant": "1.2L Turbo / 1.5L Diesel (Sample)",
+          "notes": "Sample fitment reference only"
+        }
+      ]
+    }
+  ],
+  "sampleTrackedOrders": [
+    {
+      "id": 2,
+      "orderNumber": "MH-ORD-SAMPLE-1042",
+      "verifiedEmail": false,
+      "recipientLabel": "Sample Auto Cool Service Centre",
+      "destinationLabel": "New Delhi, Delhi - 110020",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "pincode": "110020",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "paid",
+      "orderStatus": "dispatched",
+      "gatewayMode": "sandbox_test",
+      "subtotalInr": 12700,
+      "gstInr": 2286,
+      "shippingInr": 0,
+      "totalInr": 14986,
+      "courierName": "Blue Dart Surface Cargo",
+      "trackingNumber": "BD784512904IN",
+      "estimatedDelivery": "2–3 Business Days",
+      "shipmentNotes": "Sample shipment dispatched from Kashmere Gate warehouse after pressure & fitment inspection. In transit to Okhla Hub.",
+      "createdAt": "2026-11-28T07:00:23.183Z",
+      "updatedAt": "2026-11-28T07:00:23.132Z",
+      "items": [
+        {
+          "id": 2,
+          "orderId": 2,
+          "productId": 1,
+          "productNameSnapshot": "Sample 5-Groove Rotary Car AC Compressor Assembly",
+          "skuSnapshot": "SAMPLE-CMP-101",
+          "unitPriceInr": 8450,
+          "quantity": 1,
+          "lineTotalInr": 8450
+        },
+        {
+          "id": 3,
+          "orderId": 2,
+          "productId": 3,
+          "productNameSnapshot": "Sample Parallel-Flow Aluminum AC Condenser with Sub-Cooler",
+          "skuSnapshot": "SAMPLE-CND-301",
+          "unitPriceInr": 4250,
+          "quantity": 1,
+          "lineTotalInr": 4250
+        }
+      ],
+      "payments": [
+        {
+          "id": 2,
+          "gateway": "sandbox",
+          "gatewayPaymentId": null,
+          "paymentChannel": "upi",
+          "amountInr": 14986,
+          "status": "captured",
+          "verifiedAt": "2026-11-28T07:00:23.342Z",
+          "createdAt": "2026-11-28T07:00:23.392Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "orderNumber": "MH-ORD-SAMPLE-1043",
+      "verifiedEmail": false,
+      "recipientLabel": "Sample Western HVAC Spares",
+      "destinationLabel": "Mumbai, Maharashtra - 400069",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400069",
+      "paymentMethod": "cod",
+      "paymentStatus": "paid",
+      "orderStatus": "delivered",
+      "gatewayMode": "cod",
+      "subtotalInr": 8550,
+      "gstInr": 1539,
+      "shippingInr": 250,
+      "totalInr": 10339,
+      "courierName": "Delhivery Surface Express",
+      "trackingNumber": "DLV992814503IN",
+      "estimatedDelivery": "Delivered",
+      "shipmentNotes": "Sample spare parts consignment delivered and signed by workshop receiving desk.",
+      "createdAt": "2026-11-28T07:00:23.497Z",
+      "updatedAt": "2026-11-28T07:00:23.446Z",
+      "items": [
+        {
+          "id": 4,
+          "orderId": 3,
+          "productId": 6,
+          "productNameSnapshot": "Sample 12V Cabin AC Blower Motor with Impeller Wheel",
+          "skuSnapshot": "SAMPLE-BLW-601",
+          "unitPriceInr": 2850,
+          "quantity": 3,
+          "lineTotalInr": 8550
+        }
+      ],
+      "payments": [
+        {
+          "id": 3,
+          "gateway": "cod",
+          "gatewayPaymentId": null,
+          "paymentChannel": "cod",
+          "amountInr": 10339,
+          "status": "captured",
+          "verifiedAt": "2026-11-28T07:00:23.655Z",
+          "createdAt": "2026-11-28T07:00:23.705Z"
+        }
+      ]
+    }
+  ]
+}

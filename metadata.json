@@ -1,0 +1,6 @@
+{
+  "name": "MH Motor Necessities — Car AC Spare Parts",
+  "description": "Corporate car air conditioning spare parts catalogue, vehicle compatibility lookup, quotation enquiry portal, and administrator dashboard for MH Motor Necessities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
